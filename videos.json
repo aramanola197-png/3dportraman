@@ -1,0 +1,48 @@
+{
+  "home": {
+    "featuredId": "stbtc",
+    "secondaryId": "bitflow"
+  },
+  "videos": [
+    {
+      "id": "stbtc",
+      "title": "stBTC & Bitcoin Staking Bonds",
+      "description": "Stacking DAO: 483 of 505 BTC in Bond 2 came in through liquid staking.",
+      "category": "motion",
+      "driveUrl": "",
+      "poster": ""
+    },
+    {
+      "id": "bitflow",
+      "title": "Bitflow, the DEX on Stacks",
+      "description": "Product video: pools, HODLMM and $17B+ processed.",
+      "category": "motion",
+      "driveUrl": "",
+      "poster": ""
+    },
+    {
+      "id": "bitcoin-capacity",
+      "title": "$2B of Bitcoin capacity",
+      "description": "Explainer: how Bitcoin bonds on Stacks scale.",
+      "category": "motion",
+      "driveUrl": "",
+      "poster": ""
+    },
+    {
+      "id": "zest-recap",
+      "title": "Zest Protocol, October recap",
+      "description": "Monthly update: vaults, record borrows, a vault filled in 7 hours.",
+      "category": "motion",
+      "driveUrl": "",
+      "poster": ""
+    },
+    {
+      "id": "zadao-walkthrough",
+      "title": "Zero Authority DAO walkthrough",
+      "description": "Tutorial: wallet to profile, bounties and reputation.",
+      "category": "walkthrough",
+      "driveUrl": "",
+      "poster": ""
+    }
+  ]
+}

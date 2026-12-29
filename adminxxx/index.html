@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Video Manager — Raman</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07070a">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="topbar"><a href="../index.html" class="brand"><img src="../assets/logo-r-160.png" alt="R"><span>RAMAN / VIDEO MANAGER</span></a><a href="../index.html">← Back to portfolio</a></header>
+<main class="shell">
+  <div class="intro"><div class="eyebrow">PRIVATE WORKFLOW · GITHUB SYNC</div><h1>Manage your<br><span>video work.</span></h1><p>Add Google Drive links, choose the two videos shown on the homepage, arrange the gallery, and publish the update to GitHub without opening the code editor.</p></div>
+  <section class="panel connection">
+    <div class="panel-heading"><div><div class="eyebrow">01 / CONNECT</div><h2>GitHub repository</h2></div><span class="status-dot"></span></div>
+    <div class="connection-grid">
+      <label>GitHub owner<input id="repo-owner" type="text" placeholder="your-github-username" autocomplete="off"></label>
+      <label>Repository<input id="repo-name" type="text" value="3dportraman" autocomplete="off"></label>
+      <label>Branch<input id="repo-branch" type="text" value="main" autocomplete="off"></label>
+      <label class="token-field">Fine-grained access token<input id="github-token" type="password" placeholder="github_pat_…" autocomplete="off" spellcheck="false"><small>Only used in this browser session. Never saved in local storage or written into your site.</small></label>
+    </div>
+    <div class="connection-actions"><button class="button button-light" id="load-button" type="button">Connect &amp; load videos</button><a class="quiet-link" id="token-help" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Create a limited GitHub token ↗</a></div>
+    <p class="connection-note">Token permissions: select only this repository, then grant Repository permissions → Contents → Read and write. No admin, workflow, or account permissions are needed.</p>
+  </section>
+
+  <section class="panel editor" id="editor-panel" aria-live="polite">
+    <div class="panel-heading"><div><div class="eyebrow">02 / YOUR LIBRARY</div><h2>Video entries</h2><p class="panel-sub">The order below controls the full gallery from top to bottom.</p></div><span class="count" id="video-count">0 VIDEOS</span></div>
+    <div class="home-picks">
+      <label>Homepage featured <select id="home-featured"><option value="">Select the large featured card</option></select></label>
+      <label>Homepage second card <select id="home-secondary"><option value="">Select the second card</option></select></label>
+    </div>
+    <div id="video-list" class="video-list"><div class="empty-editor">Connect to your GitHub repository to load your current video list.</div></div>
+    <div class="add-row"><button class="button button-outline" id="add-video" type="button"><span>＋</span> Add more videos</button><span>One entry = one video. You can add several before saving.</span></div>
+    <div class="save-row"><div><strong>Ready to publish?</strong><small>Saving creates a commit in your GitHub repository. Your connected hosting service can then redeploy the portfolio.</small></div><button class="button button-primary" id="save-button" type="button" disabled>Save changes to GitHub ↗</button></div>
+    <div class="status-message" id="status-message" role="status" aria-live="polite"></div>
+  </section>
+  <section class="help-grid">
+    <div class="help-card"><div class="eyebrow">GOOGLE DRIVE</div><h3>Prepare each video</h3><p>In Drive, open the video’s Share settings. Set General access to <b>Anyone with the link</b>, role <b>Viewer</b>, then copy the file link. Paste the full share link into the Drive URL field.</p></div>
+    <div class="help-card"><div class="eyebrow">ORDER &amp; HOMEPAGE</div><h3>Control what visitors see</h3><p>Use ↑ and ↓ to move a video through the gallery. The two homepage selectors choose the large featured card and the second card. The third homepage card is always “See more”.</p></div>
+  </section>
+  <p class="security-note">Security: this is a static page, not a private login system. The token is sent directly from your browser to api.github.com and is not stored by this page. Do not paste your token into a public message or share this page while your token is filled in. Revoke the token in GitHub if you think it was exposed.</p>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
