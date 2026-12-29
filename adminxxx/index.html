@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio Video Manager — Raman</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07070a">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<header class="topbar"><a href="../index.html" class="brand"><img src="../assets/logo-r-160.png" alt="R"><span>RAMAN / VIDEO MANAGER</span></a><a href="../index.html">← Back to portfolio</a></header>
+<main class="shell">
+  <div class="intro"><div class="eyebrow">PRIVATE WORKFLOW · GITHUB SYNC</div><h1>Manage your<br><span>video work.</span></h1><p>Add Google Drive links, choose the two videos shown on the homepage, arrange the gallery, and publish the update to GitHub without opening the code editor.</p></div>
+  <section class="panel connection" id="login-panel">
+    <div class="panel-heading"><div><div class="eyebrow">01 / PRIVATE ACCESS</div><h2>Admin sign in</h2></div><span class="status-dot"></span></div>
+    <form id="login-form" class="login-form">
+      <label>ADMIN PASSWORD<input id="admin-password" type="password" placeholder="Enter your private admin password" autocomplete="current-password" required></label>
+      <button class="button button-light" id="login-button" type="submit">Sign in to manage videos</button>
+    </form>
+    <p class="connection-note">Your GitHub connection is handled securely by the server. You will not need to paste a GitHub token here.</p>
+    <p class="status-message" id="login-status" role="status" aria-live="polite"></p>
+  </section>
+
+  <section class="panel editor" id="editor-panel" aria-live="polite" hidden>
+    <div class="panel-heading"><div><div class="eyebrow">02 / YOUR LIBRARY</div><h2>Video entries</h2><p class="panel-sub">The order below controls the full gallery from top to bottom.</p></div><div class="editor-head-actions"><span class="count" id="video-count">0 VIDEOS</span><button class="button button-outline" id="logout-button" type="button">Sign out</button></div></div>
+    <div class="home-picks">
+      <label>Homepage featured <select id="home-featured"><option value="">Select the large featured card</option></select></label>
+      <label>Homepage second card <select id="home-secondary"><option value="">Select the second card</option></select></label>
+    </div>
+    <div id="video-list" class="video-list"></div>
+    <div class="add-row"><button class="button button-outline" id="add-video" type="button"><span>＋</span> Add more videos</button><span>One entry = one video. You can add several before saving.</span></div>
+    <div class="save-row"><div><strong>Ready to publish?</strong><small>Saving creates a commit in your GitHub repository. Your connected hosting service can then redeploy the portfolio.</small></div><button class="button button-primary" id="save-button" type="button" disabled>Save changes to GitHub ↗</button></div>
+    <div class="status-message" id="status-message" role="status" aria-live="polite"></div>
+  </section>
+  <section class="help-grid">
+    <div class="help-card"><div class="eyebrow">GOOGLE DRIVE</div><h3>Prepare each video</h3><p>In Drive, open the video’s Share settings. Set General access to <b>Anyone with the link</b>, role <b>Viewer</b>, then copy the file link. Paste the full share link into the Drive URL field.</p></div>
+    <div class="help-card"><div class="eyebrow">ORDER &amp; HOMEPAGE</div><h3>Control what visitors see</h3><p>Use ↑ and ↓ to move a video through the gallery. The two homepage selectors choose the large featured card and the second card. The third homepage card is always “See more”.</p></div>
+  </section>
+  <p class="security-note">Private admin access uses an encrypted, HTTP-only session cookie. Your GitHub token stays on the server and is never sent to the browser.</p>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
