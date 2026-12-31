@@ -1,7 +1,7 @@
 {
   "home": {
-    "featuredId": "stbtc",
-    "secondaryId": "bitflow"
+    "featuredId": "bitflow",
+    "secondaryId": "r"
   },
   "videos": [
     {
@@ -9,7 +9,7 @@
       "title": "stBTC & Bitcoin Staking Bonds",
       "description": "Stacking DAO: 483 of 505 BTC in Bond 2 came in through liquid staking.",
       "category": "motion",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/file/d/1jzQal-iPgK6bMf-U6Gd1ru9Os_VG3avO/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -17,7 +17,7 @@
       "title": "Bitflow, the DEX on Stacks",
       "description": "Product video: pools, HODLMM and $17B+ processed.",
       "category": "motion",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/file/d/1f56ZrmodgyZTBWcI-9iVg6KpvMxYy2kC/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -25,7 +25,7 @@
       "title": "$2B of Bitcoin capacity",
       "description": "Explainer: how Bitcoin bonds on Stacks scale.",
       "category": "motion",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/file/d/1NJh9XNuogCDwGhI_-hzQZELVouEZfpjS/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -33,7 +33,7 @@
       "title": "Zest Protocol, October recap",
       "description": "Monthly update: vaults, record borrows, a vault filled in 7 hours.",
       "category": "motion",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/file/d/1YTxNYWkCgbfc3m4IyL5WEHu1a09loUNT/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -41,15 +41,23 @@
       "title": "Zero Authority DAO walkthrough",
       "description": "Tutorial: wallet to profile, bounties and reputation.",
       "category": "walkthrough",
-      "driveUrl": "",
+      "driveUrl": "https://drive.google.com/file/d/1luB3YB8K4lgP6wGF3kURpAkqOUAJ3EsS/view?usp=drive_link",
       "poster": ""
     },
     {
       "id": "r",
       "title": "Rug Branch AI product ad",
-      "description": "",
+      "description": "AI video ad. Used for TV and commercial Ads.",
       "category": "ai-ad",
       "driveUrl": "https://drive.google.com/file/d/11iRA81UnMv-GhJZqVmV3A0HyUB0cfy5m/view?usp=drive_link",
+      "poster": ""
+    },
+    {
+      "id": "t",
+      "title": "Tenero Explainer",
+      "description": "An Explainer video made during launch of product.",
+      "category": "motion",
+      "driveUrl": "https://drive.google.com/file/d/176FofIQULw6-9_Tjxzg39L2Fe_YRODzc/view?usp=drive_link",
       "poster": ""
     }
   ]
