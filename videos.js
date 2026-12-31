@@ -97,13 +97,21 @@
     img.onerror = () => img.remove();
     thumb.appendChild(img);
 
+
     const play = make('span', 'play');
-    play.setAttribute('aria-hidden', 'true');
-    const drive = make('span', 'drive-pill');
-    drive.innerHTML = '<svg aria-hidden="true"><use href="#i-drive"></use></svg><span>Drive</span>';
-    const meta = make('div', 'meta');
-    const text = make('div');
-    text.appendChild(make('h3', '', video.title));
+play.setAttribute('aria-hidden', 'true');
+
+const drive = make('span', 'drive-pill');
+drive.innerHTML = `
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+        <use href="#i-drive"></use>
+    </svg>
+    <span>DRIVE</span>
+`;
+
+const meta = make('div', 'meta');
+const text = make('div');
+text.appendChild(make('h3', '', video.title));
     if (video.description) text.appendChild(make('p', '', video.description));
     meta.appendChild(text);
     meta.appendChild(make('span', 'chip', categoryLabel(video.category)));
