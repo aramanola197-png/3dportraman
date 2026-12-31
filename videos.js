@@ -103,12 +103,12 @@ play.setAttribute('aria-hidden', 'true');
 
 const drive = make('span', 'drive-pill');
 drive.innerHTML = `
-    <svg width="14" height="14" viewBox="0 0 24 24"
-         aria-hidden="true">
+    <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
         <use href="#i-drive"></use>
     </svg>
     <span>DRIVE</span>
 `;
+
 const meta = make('div', 'meta');
 const text = make('div');
 text.appendChild(make('h3', '', video.title));
