@@ -1,15 +1,15 @@
 {
   "home": {
-    "featuredId": "bitflow",
+    "featuredId": "v",
     "secondaryId": "r"
   },
   "videos": [
     {
-      "id": "stbtc",
-      "title": "stBTC & Bitcoin Staking Bonds",
-      "description": "Stacking DAO: 483 of 505 BTC in Bond 2 came in through liquid staking.",
+      "id": "v",
+      "title": "Vibewatch Explainer videos",
+      "description": "Explainer video for a Stacks project ready to use during Launching.",
       "category": "motion",
-      "driveUrl": "https://drive.google.com/file/d/1jzQal-iPgK6bMf-U6Gd1ru9Os_VG3avO/view?usp=drive_link",
+      "driveUrl": "https://drive.google.com/file/d/1x3kwXmcmKyBKjzTSZtzsXLUCYWT7ZFvJ/view?usp=sharing",
       "poster": ""
     },
     {
@@ -21,11 +21,11 @@
       "poster": ""
     },
     {
-      "id": "bitcoin-capacity",
-      "title": "$2B of Bitcoin capacity",
-      "description": "Explainer: how Bitcoin bonds on Stacks scale.",
-      "category": "motion",
-      "driveUrl": "https://drive.google.com/file/d/1NJh9XNuogCDwGhI_-hzQZELVouEZfpjS/view?usp=drive_link",
+      "id": "zadao-walkthrough",
+      "title": "Zero Authority DAO walkthrough",
+      "description": "Tutorial: wallet to profile, bounties and reputation.",
+      "category": "walkthrough",
+      "driveUrl": "https://drive.google.com/file/d/1luB3YB8K4lgP6wGF3kURpAkqOUAJ3EsS/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -37,11 +37,11 @@
       "poster": ""
     },
     {
-      "id": "zadao-walkthrough",
-      "title": "Zero Authority DAO walkthrough",
-      "description": "Tutorial: wallet to profile, bounties and reputation.",
-      "category": "walkthrough",
-      "driveUrl": "https://drive.google.com/file/d/1luB3YB8K4lgP6wGF3kURpAkqOUAJ3EsS/view?usp=drive_link",
+      "id": "t",
+      "title": "Tenero Explainer",
+      "description": "An Explainer video made during launch of product.",
+      "category": "motion",
+      "driveUrl": "https://drive.google.com/file/d/176FofIQULw6-9_Tjxzg39L2Fe_YRODzc/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -53,11 +53,19 @@
       "poster": ""
     },
     {
-      "id": "t",
-      "title": "Tenero Explainer",
-      "description": "An Explainer video made during launch of product.",
+      "id": "stbtc",
+      "title": "stBTC & Bitcoin Staking Bonds",
+      "description": "Stacking DAO: 483 of 505 BTC in Bond 2 came in through liquid staking.",
       "category": "motion",
-      "driveUrl": "https://drive.google.com/file/d/176FofIQULw6-9_Tjxzg39L2Fe_YRODzc/view?usp=drive_link",
+      "driveUrl": "https://drive.google.com/file/d/1jzQal-iPgK6bMf-U6Gd1ru9Os_VG3avO/view?usp=drive_link",
+      "poster": ""
+    },
+    {
+      "id": "bitcoin-capacity",
+      "title": "$2B of Bitcoin capacity",
+      "description": "Explainer: how Bitcoin bonds on Stacks scale.",
+      "category": "motion",
+      "driveUrl": "https://drive.google.com/file/d/1NJh9XNuogCDwGhI_-hzQZELVouEZfpjS/view?usp=drive_link",
       "poster": ""
     },
     {
@@ -66,14 +74,6 @@
       "description": "A short video on one of the Bitcoin Dilemma",
       "category": "motion",
       "driveUrl": "https://drive.google.com/file/d/1qqNvtxxx8z43fPLrjeuaO1reOhZPv5Mr/view?usp=drive_link",
-      "poster": ""
-    },
-    {
-      "id": "v",
-      "title": "Vibewatch Explainer videos",
-      "description": "Explainer video for a Stacks project ready to use during Launching.",
-      "category": "motion",
-      "driveUrl": "https://drive.google.com/file/d/1x3kwXmcmKyBKjzTSZtzsXLUCYWT7ZFvJ/view?usp=sharing",
       "poster": ""
     }
   ]
